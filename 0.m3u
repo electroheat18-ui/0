@@ -1,43 +1,43 @@
 #EXTM3U
 #EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport Main Event 4K
 http://fbuxdkpf.docsat.vip/live/9917339872/7155303110/1256710.ts
-#EXTINF:-1,SKY Sport Main Event 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport Main Event 4K
 http://pro.abct.shop/play/live.php?mac=00:1A:79:5A:BC:F0&stream=1544239&extension=ts&play_token=s4KxHa7Rfs
-#EXTINF:-1,SKY Sport Main Event 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport Main Event 4K
 http://206.212.246.66/live/AFisch23/JLNmbEFUaZ/309256.ts
-#EXTINF:-1,SKY Sport Main Event 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport Main Event 4K
 http://line.stbsmart.info/live/235299/D28843/1444578.ts
-#EXTINF:-1,SKY Sport Main Event 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport Main Event 4K
 http://line.ultrab.xyz/live/22349A6/15A29F/1444578.ts
-#EXTINF:-1,SKY Sport1 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport1 4K
 http://pro.abct.shop/play/live.php?mac=00:1A:79:5A:BC:F0&stream=1527597&extension=ts&play_token=YktVx4dbE7
-#EXTINF:-1,SKY Sport1 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport1 4K
 http://206.212.246.66/live/AFisch23/JLNmbEFUaZ/309258.ts
-#EXTINF:-1,SKY Sport1 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport1 4K
 http://clutchmediabonus.com/live/87654321/12345678/620665.ts
-#EXTINF:-1,SKY Sport1 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport1 4K
 http://fbuxdkpf.docsat.vip/live/9917339872/7155303110/1222388.ts
-#EXTINF:-1,SKY Sport1 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport1 4K
 http://line.stbsmart.info/live/235299/D28843/1444580.ts
-#EXTINF:-1,SKY Sport2 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport2 4K
 http://pro.abct.shop/play/live.php?mac=00:1A:79:5A:BC:F0&stream=1527596&extension=ts&play_token=UOwdxEZ9DG
-#EXTINF:-1,SKY Sport2 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport2 4K
 http://206.212.246.66/live/AFisch23/JLNmbEFUaZ/309259.ts
-#EXTINF:-1,SKY Sport2 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport2 4K
 http://1sn.ns1.name:18800/live/Jerrydg/pfDF67FK/233848.ts
-#EXTINF:-1,SKY Sport2 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport2 4K
 http://fbuxdkpf.docsat.vip/live/9917339872/7155303110/1222389.ts
-#EXTINF:-1,SKY Sport2 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",SKY Sport2 4K
 http://line.stbsmart.info/live/235299/D28843/1444581.ts
-#EXTINF:-1,TNT Sports 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",TNT Sports 4K
 http://clutchmediabonus.com/live/87654321/12345678/276789.ts
-#EXTINF:-1,TNT Sports 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",TNT Sports 4K
 http://206.212.246.66/live/AFisch23/JLNmbEFUaZ/224931.ts
-#EXTINF:-1,TNT Sports 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",TNT Sports 4K
 http://fbuxdkpf.docsat.vip/live/9917339872/7155303110/1222386.ts
-#EXTINF:-1,TNT Sports 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",TNT Sports 4K
 http://clutchmediabonus.com/live/dewaynebonner/0536127984/276789.ts
-#EXTINF:-1,TNT Sports 4K
+#EXTINF:-1 group-title="PREMIER LEAGUE",TNT Sports 4K
 http://line.stbsmart.info/live/235299/D28843/1449257.ts
 #EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/astrosupersportuhd.png",ASTRO Supersport 4K
 http://ndcpro123.com/live/Wylma10/VB44LMA/1470225.ts
@@ -69,51 +69,51 @@ http://204.52.191.254/play/live.php?mac=00:1A:79:7F:95:2E&stream=1803162&extensi
 http://204.52.191.254/play/live.php?mac=00:1A:79:4D:44:AC&stream=1803162&extension=ts&play_token=dmuSYPFSoJ
 #EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
 http://clutchmediabonus.com/live/jp2run%40yahoo.com/Mg9YtRr9PM/661332.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
 http://ibo-player.xyz/live/yickpbh5r1/tqw44zbogy/428627.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
 http://fbuxdkpf.docsat.vip/live/YFQVGNFR/2HGCE2XZ/171524.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
 http://44.vb4444.com/live/Nuy4dm5nb3k7vax/K5f69WBK1WRgB9g/1452614.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
 http://clutchmediabonus.com/live/87654321/12345678/661332.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/ITALY/sky.png",SKY Sport Calcio
 http://44.vb4444.com/live/GvgVG19W0MuKaYn/zNbzMUANfrFE2vu/1452614.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
 http://flsi-vbg387dehb2.dns-cloud.net/live/QEBUJca7wM/bXmPeRhjrR/375021.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
 http://44.vb4444.com/live/Nuy4dm5nb3k7vax/K5f69WBK1WRgB9g/1452645.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
 http://fbuxdkpf.docsat.vip/live/YFQVGNFR/2HGCE2XZ/34631.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
 http://ibo-player.xyz/live/yickpbh5r1/tqw44zbogy/428630.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
 http://portal.entertainmentxl.com:8080/live/joaorodrigues1/uGW9QNb2qc/123608.ts
-#EXTINF:-1 tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
+#EXTINF:-1 group-title="SERIE A" tvg-logo="http://lg.maxnow.cx:8080/logo/EUROPE/ITALY/CLACIO1.png",SKY Sport Calcio 251
 http://44.vb4444.com/live/GvgVG19W0MuKaYn/zNbzMUANfrFE2vu/1452645.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
 http://tesla4k.top/play/live.php?mac=00:1A:79:7C:BB:91&stream=1562610&extension=ts&play_token=j8dndhctje
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
 http://infinitavision.online/live/johanrivera1/edZzz3acfW/600229.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
 http://pulsetvpro.cc/live/Muhammad1/Muhammad1/661223.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
 http://3serverx.com/live/garnettejohnson2%40gmail.com/abat9X5X2Z/661223.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
 http://44.vb4444.com/live/GvgVG19W0MuKaYn/zNbzMUANfrFE2vu/1458569.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/zonadazn.png",DAZN IT
 http://44.vb4444.com/live/Nuy4dm5nb3k7vax/K5f69WBK1WRgB9g/1458569.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
 http://flsi-vbg387dehb2.dns-cloud.net/live/QEBUJca7wM/bXmPeRhjrR/387099.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
 http://44.vb4444.com/live/GvgVG19W0MuKaYn/zNbzMUANfrFE2vu/1452584.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
 http://ibo-player.xyz/live/yickpbh5r1/tqw44zbogy/428568.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
 http://ip365.cx/live/3S4575J9/QYAX6EWE/163933.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
 http://portal.entertainmentxl.com:8080/live/joaorodrigues1/uGW9QNb2qc/123619.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://img.logo-cdn.cc/skysportuno.png",SKY Sport Uno
 http://44.vb4444.com/live/Nuy4dm5nb3k7vax/K5f69WBK1WRgB9g/1452584.ts
 #EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/elevensports1uhd.png",ELEVEN Sport 4K
 http://204.52.191.254/play/live.php?mac=00:1A:79:7C:BB:91&stream=1544301&extension=ts&play_token=r1fDdXxTDh
@@ -127,73 +127,73 @@ http://4knono.shop/live/4P26MC9/8881LNT/1281071.ts
 http://line.ultrab.xyz/live/22349A6/15A29F/1444619.ts
 #EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="https://img.logo-cdn.cc/skysportbundesligauhd.png",SKY Sport Bundesliga 4K
 http://restream.oled-ott.net/play/live.php?mac=00:1A:79:1C:3E:06&stream=893917&extension=ts&play_token=JyE9NdR4sO
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportbundesligauhd.png",SKY Sport Bundesliga 4K
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="https://img.logo-cdn.cc/skysportbundesligauhd.png",SKY Sport Bundesliga 4K
 http://mag.dino.ws/play/live.php?mac=00:1A:79:1C:14:EE&stream=1284559&extension=ts&play_token=hpOqL0ZHkS
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportbundesligauhd.png",SKY Sport Bundesliga 4K
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="https://img.logo-cdn.cc/skysportbundesligauhd.png",SKY Sport Bundesliga 4K
 http://pro.testbestrest.one/play/live.php?mac=00:1A:79:A3:A6:34&stream=479814&extension=ts&play_token=lZbT8SB7Ag
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportbundesligauhd.png",SKY Sport Bundesliga 4K
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="https://img.logo-cdn.cc/skysportbundesligauhd.png",SKY Sport Bundesliga 4K
 http://crystalott.net/live/BU6a412qzVueEsR/aavrwzmcpbVn3Ng/1165184.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/skysportbundesligauhd.png",SKY Sport Bundesliga 4K
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="https://img.logo-cdn.cc/skysportbundesligauhd.png",SKY Sport Bundesliga 4K
 http://line.turbohdtv.com/live/HRM78S/Z4B36D/893917.ts
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
 http://ibo.club-xc.com:8080/live/9e3uU5NHPL/pzVNFrshT2/698215.ts
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
 http://restream.oled-ott.net/play/live.php?mac=00:1A:79:1C:3E:06&stream=1149329&extension=ts&play_token=3VvoYK82Wr
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
 http://goldenpass.xyz/live/QC3SW6ZH4GPNAUF/uZgovGLKpJ/1266764.ts
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
 http://goldenpass.xyz/live/MAGAA5G8HU/MAGGQFJSP1/1266764.ts
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn1bar.png",DAZN BAR1 DE
 http://sofinet.store/live/MAGDMK8Z1R/MAGAV14NMU/1266764.ts
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
 http://ibo.club-xc.com:8080/live/9e3uU5NHPL/pzVNFrshT2/698223.ts
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
 http://restream.oled-ott.net/play/live.php?mac=00:1A:79:1C:3E:06&stream=1149330&extension=ts&play_token=bzOP78Xajy
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
 http://goldenpass.xyz/live/QC3SW6ZH4GPNAUF/uZgovGLKpJ/45657.ts
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
 http://sofinet.store/live/MAGDMK8Z1R/MAGAV14NMU/45657.ts
-#EXTINF:-1 tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
+#EXTINF:-1 group-title="BUNDESLIGA" tvg-logo="http://img.logo-cdn.cc/dazn2bar.png",DAZN BAR2 DE
 http://goldenpass.xyz/live/MAGAA5G8HU/MAGGQFJSP1/45657.ts
-#EXTINF:-1 group-title="LA LIGA" tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
 http://fbuxdkpf.docsat.vip/live/YFQVGNFR/2HGCE2XZ/1398661.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
 http://nordhub.xyz/live/3659020/L6JGV48/1425366.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
 http://nordhub.xyz/live/S63Q574A/QWVP5G1/1425366.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
 http://fbuxdkpf.docsat.vip/live/MAGPATPU8YC/9T7MQVTP/1398661.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc/laliga.png",La Liga1 4K
 http://nordhub.xyz/live/E8AH5PX/PTVK07W/1425366.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
 http://fbuxdkpf.docsat.vip/live/YFQVGNFR/2HGCE2XZ/1398662.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
 http://4knono.shop/live/4P26MC9/8881LNT/1425367.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
 http://supketch.xyz/live/J9WK8S5P9QM7S0A/B7f8VmnrKh/1425367.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
 http://stream8k.store/live/MAGENQ8NZK/MAGN55RSH5/1425367.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/MPLUSLALIGA.png",La Liga2 4K
 http://13569-cdn8.ovh/live/0977F6F00D90D61/7k4f3OKM1O/1425367.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
 http://watchnowone.cc/live/KDHGL6P/24LHLSJ/619540.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
 http://fbuxdkpf.docsat.vip/live/YFQVGNFR/2HGCE2XZ/224832.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
 http://204.52.191.254/live/89a4e15037/d069ca9598/1680770.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
 http://204.52.191.254/live/3de2bd315/efd4c99833/1680770.ts
-#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
+#EXTINF:-1 group-title="La LIGA" tvg-logo="https://img.logo-cdn.cc//daznlaliga.png",DAZN La Liga1
 http://stream8k.store/live/MAGENQ8NZK/MAGN55RSH5/619540.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
 http://watchnowone.cc/live/KDHGL6P/24LHLSJ/975899.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
 http://watchnowone.cc/live/782318263AD0CA5/xzT1WzcNzX/975899.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
 http://204.52.191.254/live/89a4e15037/d069ca9598/1680769.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
 http://204.52.191.254/live/3de2bd315/efd4c99833/1680769.ts
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
+#EXTINF:-1 group-title="La LIGA" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/DAZNLALIGA.png",DAZN La Liga2
 http://stream8k.store/live/MAGENQ8NZK/MAGN55RSH5/975899.ts
 #EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/digiuhd.png",DIGI 4K
 http://tv24.site/play/live.php?mac=00:1A:79:04:F0:0E&stream=1284536&extension=ts&play_token=KKOtv1UU8f
@@ -212,9 +212,9 @@ http://vpn.myonline4kott.xyz/play/live.php?mac=00:1A:79:85:DD:E3&stream=2140885&
 #EXTINF:-1,DIEMA Sport2 4K
 http://nordhub.xyz/live/E8AH5PX/PTVK07W/1470227.ts
 #EXTINF:-1,DIEMA Sport2 4K
-http://line.trx-4k.com/live/0a78055ff7/4d854f77ea/2140885.ts
+http://line.lion-8k-premium.xyz/play/live.php?mac=00:1A:79:BC:83:41&stream=263399&extension=ts&play_token=irRVVPXvQp
 #EXTINF:-1,DIEMA Sport2 4K
-http://4knono.shop/live/4P26MC9/8881LNT/1470227.ts
+http://line.lion-8k-premium.xyz/play/live.php?mac=00:1A:79:BD:6C:C3&stream=263399&extension=ts&play_token=ShlaLmCIw6&sn2=
 #EXTINF:-1,DIEMA Sport3 4K
 http://line.trx-4k.com/live/0a78055ff7/4d854f77ea/2131034.ts
 #EXTINF:-1,DIEMA Sport3 4K
@@ -274,17 +274,31 @@ http://goldenpass.xyz/live/EWXP84N/Q2Y8Z8U/1281054.ts
 #EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/la1uhd.png",LA1 4K
 http://goldenpass.xyz/live/EWXP84N/Q2Y8Z8U/1287088.ts
 #EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT 1
+http://line.lion-8k-premium.xyz/play/live.php?mac=00:1A:79:BD:6C:C3&stream=1414762&extension=ts&play_token=4tzuH3TQ1G&sn2=
+#EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT 1
 http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153116&extension=ts&play_token=CIF1mh7oYo
+#EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT 2
+http://line.lion-8k-premium.xyz/play/live.php?mac=00:1A:79:BD:6C:C3&stream=1414761&extension=ts&play_token=ZYsOiILtxM&sn2=
 #EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT 2
 http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153115&extension=ts&play_token=KOcJ6FMocA
 #EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT 3
+http://line.lion-8k-premium.xyz/play/live.php?mac=00:1A:79:BD:6C:C3&stream=1414760&extension=ts&play_token=AEC45EFvZv&sn2=
+#EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT 3
 http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153114&extension=ts&play_token=ioxkqjaxnM
+#EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT LEAGUE 1
+http://line.lion-8k-premium.xyz/play/live.php?mac=00:1A:79:BD:6C:C3&stream=1414751&extension=ts&play_token=RlfAVgDYDg
 #EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT LEAGUE 1
 http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153120&extension=ts&play_token=OmOPLGvIzF
 #EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT LEAGUE 2
+http://line.lion-8k-premium.xyz/play/live.php?mac=00:1A:79:BD:6C:C3&stream=1414750&extension=ts&play_token=nhdSivHUWx
+#EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT LEAGUE 2
 http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153119&extension=ts&play_token=i76bXtbphr
 #EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT LEAGUE 3
+http://line.lion-8k-premium.xyz/play/live.php?mac=00:1A:79:BD:6C:C3&stream=1414749&extension=ts&play_token=pMaP0BDIUi
+#EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT LEAGUE 3
 http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153118&extension=ts&play_token=gG1BD6FABF
+#EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT LEAGUE 4
+http://line.lion-8k-premium.xyz/play/live.php?mac=00:1A:79:BD:6C:C3&stream=1414748&extension=ts&play_token=2ZRnufGz3z
 #EXTINF:-1 group-title="GREECE" tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",GR: MAGENTA SPORT LEAGUE 4
 http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153117&extension=ts&play_token=BHyuWO1Z86
 
