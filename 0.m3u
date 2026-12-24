@@ -265,9 +265,27 @@ http://0.fixedurl.cc/live/3d7fajr2gz/9gu8qhhfnR/318127.ts
 http://4y-ott.online/play/live.php?mac=00:1A:79:00:23:D6&stream=1414753&extension=ts&play_token=uFN4eJHxlz
 #EXTINF:-1,MAGENTA Sport 4K
 http://204.52.191.254/live/89a4e15037/d069ca9598/2153121.ts
+#EXTINF:-1,MAGENTA Sport 4K
+http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153121&extension=ts&play_token=X75uPtW3Ny
 #EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/rtluhd.png",RTL 4K
 http://goldenpass.xyz/live/EWXP84N/Q2Y8Z8U/1281058.ts
 #EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/raiuhd.png",RAI1 4K
 http://goldenpass.xyz/live/EWXP84N/Q2Y8Z8U/1281054.ts
 #EXTINF:-1 tvg-logo="https://img.logo-cdn.cc/la1uhd.png",LA1 4K
 http://goldenpass.xyz/live/EWXP84N/Q2Y8Z8U/1287088.ts
+#EXTINF:-1 group-title="GREECE",MAGENTA SPORT
+#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",MAGENTA SPORT 1
+http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153116&extension=ts&play_token=CIF1mh7oYo
+#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",MAGENTA SPORT 2
+http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153115&extension=ts&play_token=KOcJ6FMocA
+#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",MAGENTA SPORT 3
+http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153114&extension=ts&play_token=ioxkqjaxnM
+#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",MAGENTA SPORT LEAGUE 1
+http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153120&extension=ts&play_token=OmOPLGvIzF
+#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",MAGENTA SPORT LEAGUE 2
+http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153119&extension=ts&play_token=i76bXtbphr
+#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",MAGENTA SPORT LEAGUE 3
+http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153118&extension=ts&play_token=gG1BD6FABF
+#EXTINF:-1 tvg-logo="https://img.logo-cdn.cc//MAGENTATV.png",MAGENTA SPORT LEAGUE 4
+http://pro.dynexisis.xyz/play/live.php?mac=00:1A:79:7E:11:B0&stream=2153117&extension=ts&play_token=BHyuWO1Z86
+
